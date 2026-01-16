@@ -1,0 +1,86 @@
+/* Cart Page Specific Styles */
+.cart-container {
+    margin: 80px auto;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cart-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    color: #fff;
+    background: #5a8d79;
+    font-weight: normal;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+td input {
+    width: 45px;
+    height: 30px;
+    padding: 5px;
+}
+
+td a {
+    color: #ff523b;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+td img {
+    width: 80px;
+    height: 80px;
+    margin-right: 15px;
+}
+
+.total-price {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.total-price table {
+    border-top: 3px solid #5a8d79;
+    width: 100%;
+    max-width: 400px;
+}
+
+td:last-child {
+    text-align: right;
+}
+
+th:last-child {
+    text-align: right;
+}
+
+.checkout-btns {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #5a8d79;
+    color: #5a8d79;
+}
+
+.btn-outline:hover {
+    background: #5a8d79;
+    color: #fff;
+}

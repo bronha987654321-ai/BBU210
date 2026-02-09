@@ -1,0 +1,62 @@
+/* About Page Specific Styles */
+.about-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 60px 0;
+    align-items: center;
+}
+
+.about-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-content h2 {
+    text-align: left;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.about-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-content ul li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.about-content ul li::before {
+    content: "🌿";
+    position: absolute;
+    left: 0;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 50px 5px 50px 5px; /* Creative rounded corners */
+    box-shadow: 10px 10px 0px #8ec1a7;
+}
+
+.mission-statement {
+    text-align: center;
+    padding: 40px;
+    background: #eaf4ef;
+    margin: 40px 0;
+    border-radius: 10px;
+}
+
+.mission-statement blockquote {
+    font-style: italic;
+    font-size: 1.5rem;
+    color: #5a8d79;
+    margin: 0;
+}
